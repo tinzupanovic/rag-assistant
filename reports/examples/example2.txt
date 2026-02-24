@@ -1,0 +1,7 @@
+Q: How did Roman society look like?
+A: Roman society was highly stratified, 
+with patricians holding most political and economic power, 
+while plebeians made up the majority of the population and included farmers, 
+artisans, and merchants [03_ancient_rome.txt::chunk_00000]. 
+Slavery was widespread and formed a crucial part of the Roman economy, 
+with enslaved people working in various sectors [03_ancient_rome.txt::chunk_00001].

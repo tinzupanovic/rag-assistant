@@ -1,0 +1,11 @@
+id,question,k,top_score,expected_sources,retrieved_sources,recall@k,mrr,predicted_unknown,should_be_unknown,unknown_correct
+q001,What is synaptic plasticity?,5,0.4768514633178711,04_human_memory.txt,"04_human_memory.txt,04_human_memory.txt,04_human_memory.txt,01_quantum_computing.txt,01_quantum_computing.txt",1.0,1.0,False,False,True
+q002,What is quantum entanglement?,5,0.6036097407341003,01_quantum_computing.txt,"01_quantum_computing.txt,01_quantum_computing.txt,01_quantum_computing.txt,04_human_memory.txt,04_human_memory.txt",1.0,1.0,False,False,True
+q003,What is the Big Bang Theory?,5,0.19150248169898987,,"01_quantum_computing.txt,03_ancient_rome.txt,01_quantum_computing.txt,01_quantum_computing.txt,04_human_memory.txt",1.0,1.0,True,True,True
+q003,What is renewable energy?,5,0.7398965358734131,02_renewable_energy.txt,"02_renewable_energy.txt,02_renewable_energy.txt,02_renewable_energy.txt,01_quantum_computing.txt,04_human_memory.txt",1.0,1.0,False,False,True
+q003,What is ancient rome?,5,0.5564572811126709,03_ancient_rome.txt,"03_ancient_rome.txt,03_ancient_rome.txt,03_ancient_rome.txt,04_human_memory.txt,05_cybersecurity.txt",1.0,1.0,False,False,True
+q003,What is the CIA triad?,5,0.44590815901756287,05_cybersecurity.txt,"05_cybersecurity.txt,03_ancient_rome.txt,05_cybersecurity.txt,03_ancient_rome.txt,04_human_memory.txt",1.0,1.0,False,False,True
+q003,What is the phishing?,5,0.48537197709083557,05_cybersecurity.txt,"05_cybersecurity.txt,05_cybersecurity.txt,04_human_memory.txt,04_human_memory.txt,01_quantum_computing.txt",1.0,1.0,False,False,True
+q003,How long is sensory memory?,5,0.596153199672699,04_human_memory.txt,"04_human_memory.txt,04_human_memory.txt,04_human_memory.txt,01_quantum_computing.txt,03_ancient_rome.txt",1.0,1.0,False,False,True
+q003,How old is the universe?,5,0.1496959924697876,,"03_ancient_rome.txt,01_quantum_computing.txt,04_human_memory.txt,01_quantum_computing.txt,04_human_memory.txt",1.0,1.0,True,True,True
+q003,Which types of power depend on weather conditions?,5,0.475622296333313,02_renewable_energy.txt,"02_renewable_energy.txt,02_renewable_energy.txt,02_renewable_energy.txt,03_ancient_rome.txt,05_cybersecurity.txt",1.0,1.0,False,False,True

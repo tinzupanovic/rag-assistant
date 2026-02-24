@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# notebooks
+.ipynb_checkpoints/
+.pytest_cache/
+
+# OS
+.DS_Store
+
+# env/venv
+.venv/
+.env
+
+# data/artifacts
+data/index/
+data/raw_docs/

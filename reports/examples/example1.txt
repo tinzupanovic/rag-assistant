@@ -1,0 +1,3 @@
+Q: What is synaptic plasticity?
+A: Synaptic plasticity refers to the changes in synaptic connections between neurons resulting from experience, 
+which is a key aspect of learning and memory [04_human_memory.txt::chunk_00001].

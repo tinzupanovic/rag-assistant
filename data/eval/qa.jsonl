@@ -1,0 +1,10 @@
+{"id":"q001","question":"What is synaptic plasticity?","expected_sources":["04_human_memory.txt"]}
+{"id":"q002","question":"What is quantum entanglement?","expected_sources":["01_quantum_computing.txt"]}
+{"id":"q003","question":"What is the Big Bang Theory?","expected_sources":[]}
+{"id":"q003","question":"What is renewable energy?","expected_sources":["02_renewable_energy.txt"]}
+{"id":"q003","question":"What is ancient rome?","expected_sources":["03_ancient_rome.txt"]}
+{"id":"q003","question":"What is the CIA triad?","expected_sources":["05_cybersecurity.txt"]}
+{"id":"q003","question":"What is the phishing?","expected_sources":["05_cybersecurity.txt"]}
+{"id":"q003","question":"How long is sensory memory?","expected_sources":["04_human_memory.txt"]}
+{"id":"q003","question":"How old is the universe?","expected_sources":[]}
+{"id":"q003","question":"Which types of power depend on weather conditions?","expected_sources":["02_renewable_energy.txt"]}
